@@ -211,7 +211,7 @@ Installing the VS Code Server CLI is optional, allowing you to easily
 [access the running instances using VS Code Desktop or a browser](/container-engine/tutorials/development-tools/vscode-remote-development#interactive-mode)
 for testing and troubleshooting purposes.
 
-[Rclone](/container-engine/tutorials/performance/high-performance-storage-solutions#integrate-rclone-in-your-applications)
+[Rclone](/container-engine/tutorials/performance/high-performance-storage-solutions#integrating-rclone-into-your-applications)
 is the tool used for data synchronization between Salad nodes and cloud storage. Some cloud storage providers charge for
 egress traffic, while ingress traffic is typically free. We recommend a vendor (such as Cloudflare R2) that does not
 charge egress fees.
@@ -348,7 +348,7 @@ sizes under various hyperparameter settings.
 
 As a general guideline, we recommend saving at least one checkpoint per hour. To achieve this, you’ll need to set an
 appropriate **saving_steps** value.
-[Most Salad nodes provide upload throughput of at least 20 Mbps](/container-engine/tutorials/performance/high-performance-storage-solutions#solution-test-using-cloudflare-r2-and-rclone-on-saladcloud),
+[Most Salad nodes provide upload throughput of at least 20 Mbps](/container-engine/tutorials/performance/high-performance-storage-solutions#cloud-storage-benchmarking-on-saladcloud),
 which is sufficient to upload approximately 6–7 GB of data to the cloud within an hour.
 
 If your checkpoint size is relatively small, consider lowering the saving_steps value to generate more frequent
