@@ -268,9 +268,9 @@ The gateway returns 503 when no ready instance can take the request.
 
 - Ensure your container is listening on the correct port. The port you specify in the Salad configuration must match the
   port your application is listening on inside the container.
-- Ensure your container listens on [IPv6](/container-engine/how-to-guides/gateway/enabling-ipv6#enabling-ipv6). The
-  Container Gateway reaches your container over IPv6, so a server bound only to `0.0.0.0` gets 503 errors. Set your host
-  to `::` instead, which accepts IPv4 and IPv6.
+- Ensure your container listens on [IPv6](/container-engine/how-to-guides/gateway/enabling-ipv6). The Container Gateway
+  reaches your container over IPv6, so a server bound only to `0.0.0.0` gets 503 errors. Set your host to `::` instead,
+  which accepts IPv4 and IPv6.
 - Ensure your [readiness probe](/container-engine/explanation/infrastructure-platform/health-probes) does not pass until
   the server is able to accept traffic. If the readiness probe passes before the server is ready, Salad Gateway will
   route traffic to the container, but the container may not be able to handle it yet, resulting in 503 errors.

@@ -7,8 +7,8 @@ sidebarTitle: 'Long-Running Tasks'
 _Last Updated: July 13, 2026_
 
 There are
-[two primary methods](/container-engine/explanation/core-concepts/architectural-overview#provide-input-to-applications)
-to provide inputs and retrieve results from applications running on SaladCloud:
+[two primary methods](/container-engine/explanation/core-concepts/architectural-overview#accessing-your-applications) to
+provide inputs and retrieve results from applications running on SaladCloud:
 
 - **SaladCloud’s Container Gateway:** The client application sends requests to the gateway, which forwards them to the
   container instances, waits for their responses, and then relays the responses back to the client.
@@ -102,7 +102,7 @@ tested and aligned:
 
 The asymmetric bandwidth of SaladCloud is notable, as many nodes are located in residential networks. Your applications
 may perform
-[initial checks to filter nodes](/container-engine/tutorials/performance/high-performance-apps#perform-initial-checks-to-filter-nodes)
+[initial checks to filter nodes](/container-engine/tutorials/performance/high-performance-apps#perform-initial-checks-before-serving-traffic)
 with specific download and upload speeds.
 
 Consider using
