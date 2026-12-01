@@ -2147,6 +2147,102 @@
     {
       "source": "/api-reference/inference_endpoints/1",
       "destination": "/reference/saladcloud-api/inference-endpoints/list-inference-endpoints"
+    },
+    {
+      "source": "/docs/architecture",
+      "destination": "/container-engine/explanation/core-concepts/architectural-overview"
+    },
+    {
+      "source": "/api-reference/container-groups/create-container-group",
+      "destination": "/reference/saladcloud-api/container-groups/create-container-group"
+    },
+    {
+      "source": "/api-reference/container-groups/get-container-group",
+      "destination": "/reference/saladcloud-api/container-groups/get-container-group"
+    },
+    {
+      "source": "/reference/saladcloud-api/container_groups/create-a-container-group",
+      "destination": "/reference/saladcloud-api/container-groups/create-container-group"
+    },
+    {
+      "source": "/reference/saladcloud-api/container_groups/update-a-container-group",
+      "destination": "/reference/saladcloud-api/container-groups/update-container-group"
+    },
+    {
+      "source": "/reference/saladcloud-api/container_groups/start-a-container-group",
+      "destination": "/reference/saladcloud-api/container-groups/start-container-group"
+    },
+    {
+      "source": "/reference/saladcloud-api/container_groups/stop-a-container-group",
+      "destination": "/reference/saladcloud-api/container-groups/stop-container-group"
+    },
+    {
+      "source": "/container-engine/tutorials/performance/service-performance",
+      "destination": "/container-engine/explanation/core-concepts/service-performance"
+    },
+    {
+      "source": "/container-engine/guides/run-triton-server",
+      "destination": "/container-engine/tutorials/machine-learning/run-triton-server"
+    },
+    {
+      "source": "/docs/health-probes",
+      "destination": "/container-engine/explanation/infrastructure-platform/health-probes"
+    },
+    {
+      "source": "/container-engine/how-to-guides/health-probes",
+      "destination": "/container-engine/explanation/infrastructure-platform/health-probes"
+    },
+    {
+      "source": "/container-engine/explanation/container-groups/health-probes",
+      "destination": "/container-engine/explanation/infrastructure-platform/health-probes"
+    },
+    {
+      "source": "/container-engine/explanation/infrastructure-platform/readiness-probe",
+      "destination": "/container-engine/explanation/infrastructure-platform/readiness-probes"
+    },
+    {
+      "source": "/container-engine/explanation/infrastructure-platform/startup-probe",
+      "destination": "/container-engine/explanation/infrastructure-platform/startup-probes"
+    },
+    {
+      "source": "/products/sce/getting-started/pricing",
+      "destination": "/container-engine/explanation/billing-pricing/billing"
+    },
+    {
+      "source": "/products/sce/billing/pricing",
+      "destination": "/container-engine/explanation/billing-pricing/billing"
+    },
+    {
+      "source": "/container-engine/explanation/billing/pricing",
+      "destination": "/container-engine/explanation/billing-pricing/billing"
+    },
+    {
+      "source": "/container-engine/explanation/billing",
+      "destination": "/container-engine/explanation/billing-pricing/billing"
+    },
+    {
+      "source": "/reference/gpu-classes",
+      "destination": "/reference/saladcloud-api/organizations/list-gpu-classes"
+    },
+    {
+      "source": "/products/sce/job-queues/job-queue-worker",
+      "destination": "/container-engine/how-to-guides/job-processing/queue-worker"
+    },
+    {
+      "source": "/container-engine/faqs",
+      "destination": "/container-engine/explanation/core-concepts/faqs"
+    },
+    {
+      "source": "/container-engine/explanation/core-concepts/faq",
+      "destination": "/container-engine/explanation/core-concepts/faqs"
+    },
+    {
+      "source": "/container-engine/how-to-guides/ssh",
+      "destination": "/container-engine/explanation/container-groups/ssh-and-terminal"
+    },
+    {
+      "source": "/products/sce/container-groups/ssh",
+      "destination": "/container-engine/explanation/container-groups/ssh-and-terminal"
     }
   ]
 }
