@@ -863,7 +863,7 @@ components:
             https://matrix-rest-api.salad.com/.well-known/workload-jwks.json.
           type: string
           examples:
-            - eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhYmMxMjMiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTUxNjI0OTAyMn0.8EYto39v_-5ZKVRZYPKj0S-xuxtTUfWgeQ4QIFuW8mo
+            - eyJhbGciOiJFUzI1NiIsImtpZCI6InNhbGFkLXdvcmtsb2FkLTIwMjUtMDMtMTlUMTY6NTk6NTEuMDAyMDA5OFoiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJkMmQ4MzI3NS1iMTBhLWM5NTctOGYxYy04OTY2NmEwNWRjNzkiLCJqdGkiOiI4NzY1OWU0My0xOWIwLTQzMzgtYjNjYy1kMGEzMDNjNzJhZjYiLCJzYWxhZF9tYWNoaW5lX2lkIjoiZDJkODMyNzUtYjEwYS1jOTU3LThmMWMtODk2NjZhMDVkYzc5Iiwic2FsYWRfd29ya2xvYWRfaWQiOiIyMTVmMGJmNy1jNGMyLTQ0NTctODVjNS03MWNkMDgxOWRlZjciLCJzYWxhZF93b3JrbG9hZF9uYW1lIjoicnhsYWItZGVtby1qd3QtYXV0aGVudGljYXRpb24iLCJzYWxhZF9vcmdhbml6YXRpb25faWQiOiIyYzM1NzNiNi04OGRlLTQwNjctODIxZi0xYWYwODhiZDljNmEiLCJzYWxhZF9vcmdhbml6YXRpb25fbmFtZSI6InJ4bGFiIiwiYXVkIjoiMmMzNTczYjYtODhkZS00MDY3LTgyMWYtMWFmMDg4YmQ5YzZhIiwiZXhwIjoxNzQzMTAxNzQ2LCJpc3MiOiJodHRwczovL21hdHJpeC1hcGkuc2FsYWQuaW8iLCJpYXQiOjE3NDMxMDE0NDYsIm5iZiI6MTc0MzEwMTQ0Nn0.B2VjVvEb3Jbwhs7fxnvbaaYE4tYmppW1--UI4XFCCeiDgPeNdRGSyBeQ7H7zt5oNOtdwW4MkKVQT9VyevxbIlw
           maxLength: 1000
           minLength: 1
       required:
