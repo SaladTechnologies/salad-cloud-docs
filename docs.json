@@ -2243,6 +2243,78 @@
     {
       "source": "/products/sce/container-groups/ssh",
       "destination": "/container-engine/explanation/container-groups/ssh-and-terminal"
+    },
+    {
+      "source": "/products/sce/billing/billing",
+      "destination": "/container-engine/explanation/billing-pricing/billing"
+    },
+    {
+      "source": "/reference/get_container_group",
+      "destination": "/reference/saladcloud-api/container-groups/get-container-group"
+    },
+    {
+      "source": "/container-engine/how-to-guides/job-processing/queue-workerdisable",
+      "destination": "/container-engine/how-to-guides/job-processing/queue-worker"
+    },
+    {
+      "source": "/ai-gateway/reference/pricingallocating",
+      "destination": "/ai-gateway/reference/pricing"
+    },
+    {
+      "source": "/container-engine/how-to-guides/performance/high-performance-apps",
+      "destination": "/container-engine/tutorials/performance/high-performance-apps"
+    },
+    {
+      "source": "/container-engine/environment-variables",
+      "destination": "/container-engine/how-to-guides/environment-variables"
+    },
+    {
+      "source": "/container-engine/explanation/core-concepts/container-groups",
+      "destination": "/container-engine/explanation/container-groups/container-groups"
+    },
+    {
+      "source": "/container-engine/containers/autoscaling",
+      "destination": "/container-engine/explanation/infrastructure-platform/autoscaling"
+    },
+    {
+      "source": "/container-engine/explanation/infrastructure-platform/container-gateway",
+      "destination": "/container-engine/explanation/infrastructure-platform/networking"
+    },
+    {
+      "source": "/container-engine/explanation/overview",
+      "destination": "/container-engine/explanation/core-concepts/overview"
+    },
+    {
+      "source": "/products/sce/getting-started/introduction",
+      "destination": "/container-engine/explanation/core-concepts/overview"
+    },
+    {
+      "source": "/docs/salad-container-engine",
+      "destination": "/container-engine/explanation/core-concepts/overview"
+    },
+    {
+      "source": "/products/sce/container-groups/overview",
+      "destination": "/container-engine/explanation/container-groups/container-groups"
+    },
+    {
+      "source": "/products/sce/jobs/job-queues",
+      "destination": "/container-engine/explanation/job-processing/job-queues"
+    },
+    {
+      "source": "/reference/saladcloud-api/queues/create-queue-job",
+      "destination": "/reference/saladcloud-api/queues/create-job"
+    },
+    {
+      "source": "/reference/list-jobs",
+      "destination": "/reference/saladcloud-api/queues/list-jobs"
+    },
+    {
+      "source": "/agents/container-engine/manage-queue-autoscaling",
+      "destination": "/agents/container-engine/configure-job-queue-autoscaling"
+    },
+    {
+      "source": "/billing/payment-methods",
+      "destination": "/general/explanation/billing"
     }
   ]
 }
