@@ -41,15 +41,23 @@ the [Update Container Group API](/reference/saladcloud-api/container-groups/upda
   both whether your instances can be preempted by higher priority container groups and the hourly rate billed from that
   point on.
 - **Raising priority** is allowed at any time on a running container group.
-- **Lowering priority** on a running container group is only allowed once the container group has been running at its
-  current priority level for 1 hour. The hour counts from the container group's last start or its last priority change,
-  whichever is later, and a priority change in either direction restarts it. This applies while the container group is
-  deploying or running.
+- **Lowering priority** on a running container group is only allowed 1 hour after the container group was last started,
+  scaled up, edited, or had its priority changed. This applies while the container group is deploying or running. The
+  hour restarts when you:
+  - Start the container group.
+  - Change its priority, in either direction.
+  - Increase its replica count. This includes increases made by an autoscaler or by scheduled scaling.
+  - Make any other edit to the container group, such as its image, command, environment variables, resources, GPU
+    classes, country codes, health probes, or logging.
+- **Scaling down and renaming** a container group don't restart the hour.
+- **Autoscaled container groups.** A container group whose replica count keeps going up can't lower its priority until
+  it has gone 1 hour without a scale-up. To lower it sooner, stop the container group, change the priority, and start it
+  again.
 - **Rejected changes.** If you attempt to lower the priority before the hour has passed, the request is rejected and the
   container group keeps its current priority level. The API returns HTTP `400` with the problem type
-  `container_group_update_exception` and the message: "The priority of a running container group can only be lowered
-  after it has been running at this priority for 60 minutes. Stop the container group to change its priority
-  immediately." The Portal shows the same error.
+  `container_group_update_exception` and the message: "The priority of a running container group can only be lowered 60
+  minutes after it was last started, scaled up, edited or had its priority changed. Stop the container group to change
+  its priority immediately." The Portal shows the same error.
 - **Stopped container groups** can change priority freely, and stopping clears the 1-hour timer. To move a running
   container group to a lower priority level right away, stop the container group, change the priority, and start it
   again. The new priority level applies when the container group starts.
