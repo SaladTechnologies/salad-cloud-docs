@@ -224,9 +224,10 @@ This checklist is for SCE. For checklists for APIs and SGS, check the relevant d
 ### Can I change the priority of a running container group?
 
 Yes. Priority changes apply to running instances immediately, without restarting or redeploying them. You can raise the
-priority of a running container group at any time. You can lower the priority of a running container group only after it
-has been running at its current priority for 1 hour. A request made sooner is rejected and the container group keeps its
-current priority. To lower it right away, stop the container group, change the priority, and start it again. See
+priority of a running container group at any time. You can lower the priority of a running container group only 1 hour
+after it was last started, scaled up, edited, or had its priority changed. A request made sooner is rejected and the
+container group keeps its current priority. To lower it right away, stop the container group, change the priority, and
+start it again. See
 [Changing Priority](/container-engine/explanation/billing-pricing/priority-pricing#changing-priority).
 
 ### How do I use SSH with Salad?
